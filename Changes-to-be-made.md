@@ -1,0 +1,23 @@
+Welcome to the COEN174-Project wiki!
+
+Changes to be made (ordered by severity 1-5):
+
+Be able to search all of the Foundation’s courses, not just foundations courses that have equivalents in the database (4)
+
+When you resize the window, the text of “To find descriptions” is in an awkward location (3)
+
+When adding a course, you shouldn’t have to enter both course number and name for foundations courses, could be drop down menu (4)
+
+Filter Drop Down menus based on other filters that have been set (3)
+
+For foundations equivalents dropdown display all foundations equivalents, and no duplications due to misspellings (4)
+
+Export to CSV file (3)
+
+First choice in dropdown be “all” instead of blank for clarity (2)
+
+Live update of list by filters (2)
+
+Hide all database credentials in a config file (4)
+
+Format all course entries, make everything all caps, course ID has space in it (3)
