@@ -20,4 +20,4 @@ Hide all database credentials in a config file (4)
 
 Format all course entries, make everything all caps, course ID has space in it (3)
 
-Create 'clear' button for search form (2) - Christine 
+Create 'clear' button for search form (2) - Christine [DONE] - committed
