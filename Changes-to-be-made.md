@@ -4,7 +4,7 @@ Be able to search all of the Foundation’s courses, not just foundations course
 
 When you resize the window, the text of “To find descriptions” is in an awkward location (3)
 
-When adding a course, you shouldn’t have to enter both course number and name for foundations courses, could be drop down menu (4)
+DONE - When adding a course, you shouldn’t have to enter both course number and name for foundations courses, could be drop down menu (4)
 
 Filter Drop Down menus based on other filters that have been set (3)
 
