@@ -1,4 +1,4 @@
-Changes to be made (ordered by severity 1-5):
+Changes to be made (with severity 1-5):
 
 Be able to search all of the Foundation’s courses, not just foundations courses that have equivalents in the database (4)
 
