@@ -1,6 +1,6 @@
 Changes to be made (with severity 1-5):
 
-Be able to search all of the Foundation’s courses, not just foundations courses that have equivalents in the database (4)
+Be able to search all of the Foundation’s courses, not just foundations courses that have equivalents in the database (4) - Christine [DONE] - committed
 
 When you resize the window, the text of “To find descriptions” is in an awkward location (3)
 
