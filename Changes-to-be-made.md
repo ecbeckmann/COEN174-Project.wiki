@@ -12,11 +12,11 @@ For foundations equivalents dropdown display all foundations equivalents, and no
 
 Export to CSV file (3)
 
-First choice in dropdown be “all” instead of blank for clarity (2)
+First choice in dropdown be “all” instead of blank for clarity (2) - Christine [DONE] -committed
 
 Live update of list by filters (2)
 
-Hide all database credentials in a config file (4)
+Hide all database credentials in a config file (4) --> Christine [DONE] - committed 
 
 Format all course entries, make everything all caps, course ID has space in it (3)
 
