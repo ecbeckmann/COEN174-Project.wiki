@@ -1,5 +1,3 @@
-Welcome to the COEN174-Project wiki!
-
 Changes to be made (ordered by severity 1-5):
 
 Be able to search all of the Foundation’s courses, not just foundations courses that have equivalents in the database (4)
@@ -21,3 +19,5 @@ Live update of list by filters (2)
 Hide all database credentials in a config file (4)
 
 Format all course entries, make everything all caps, course ID has space in it (3)
+
+Create 'clear' button for search form (2)
