@@ -2,7 +2,7 @@ Changes to be made (with severity 1-5):
 
 Be able to search all of the Foundation’s courses, not just foundations courses that have equivalents in the database (4) - Christine [DONE] - committed
 
-When you resize the window, the text of “To find descriptions” is in an awkward location (3)
+When you resize the window, the text of “To find descriptions” is in an awkward location (3) - Christine [DONE] - committed 
 
 When adding a course, you shouldn’t have to enter both course number and name for foundations courses, could be drop down menu (4) - Eric [DONE] - committed
 
