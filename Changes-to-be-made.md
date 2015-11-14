@@ -8,7 +8,7 @@ When adding a course, you shouldn’t have to enter both course number and name 
 
 Filter Drop Down menus based on other filters that have been set (3)
 
-For foundations equivalents dropdown display all foundations equivalents, and no duplications due to misspellings (4) --> this will be fixed when we implement control for user inputs in the add.php page
+For foundations equivalents dropdown display all foundations equivalents, and no duplications due to misspellings (4) --> this will be fixed when we implement control for user inputs in the add.php page - Eric [DONE]
 
 Export to CSV file (3)
 
