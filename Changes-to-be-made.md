@@ -21,3 +21,18 @@ Hide all database credentials in a config file (4) --> Christine [DONE] - commit
 Format all course entries, make everything all caps, course ID has space in it (3)
 
 Create 'clear' button for search form (2) - Christine [DONE] - committed
+
+
+**Comments from Mikael:**
+
+The login page should have a "Back Home" button to bring you back to the main page (2)
+
+The "Back Home" button on the add courses page should go back to the main page and not just the previous page. (3)
+
+The SCU Equivalent Name on the add courses page shouldn't be modifiable (4)
+
+When the dropdown filters are changed, we shouldn't reload the page do display all the courses again (4)
+
+We should change "Submit" to "Search" to make the function clearer (4)
+
+We mispelled "Descriptions" on the main page (4)
