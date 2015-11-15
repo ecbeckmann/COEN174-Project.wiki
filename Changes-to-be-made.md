@@ -26,6 +26,8 @@ Alphabetize the schools dropdown menu (4)
 
 Filter the Course Name and Course Number with respect to each other (3)
 
+Automatically capitalize all inputs (4)
+
 
 **Comments from Mikael:**
 
