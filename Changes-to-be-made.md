@@ -22,6 +22,10 @@ Format all course entries, make everything all caps, course ID has space in it (
 
 Create 'clear' button for search form (2) - Christine [DONE] - committed
 
+Alphabetize the schools dropdown menu (4)
+
+Filter the Course Name and Course Number with respect to each other (3)
+
 
 **Comments from Mikael:**
 
