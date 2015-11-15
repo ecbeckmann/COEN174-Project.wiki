@@ -6,7 +6,7 @@ When you resize the window, the text of “To find descriptions” is in an awkw
 
 When adding a course, you shouldn’t have to enter both course number and name for foundations courses, could be drop down menu (4) - Eric [DONE] - committed
 
-Filter Drop Down menus based on other filters that have been set (3)
+Filter Drop Down menus based on other filters that have been set (3) - Eric [DONE] - committed
 
 For foundations equivalents dropdown display all foundations equivalents, and no duplications due to misspellings (4) --> this will be fixed when we implement control for user inputs in the add.php page - Eric [DONE]
 
