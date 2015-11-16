@@ -33,9 +33,9 @@ Displaying the names in the dropdowns still glitches when there are double space
 
 **Comments from Mikael:**
 
-The login page should have a "Back Home" button to bring you back to the main page (2)
+The login page should have a "Back Home" button to bring you back to the main page (2) - Christine [DONE]
 
-The "Back Home" button on the add courses page should go back to the main page and not just the previous page. (3)
+The "Back Home" button on the add courses page should go back to the main page and not just the previous page. (3) - Christine [DONE]
 
 The SCU Equivalent Name on the add courses page shouldn't be modifiable (4) - Eric [DONE]
 
@@ -44,3 +44,7 @@ When the dropdown filters are changed, we shouldn't reload the page do display a
 We should change "Submit" to "Search" to make the function clearer (4) - Eric [NO LONGER NEEDED BECAUSE WE REMOVED SEARCH BUTTON]
 
 We mispelled "Descriptions" on the main page (4) - Eric [DONE]
+
+**Comments from Vishvesh**
+1) I checked the source code of the page and I found "<!DOCTYPE HTML>...</html>" twice in a single page. That isn't proper. (I'm not sure what page he is talking about because I couldn't find it)
+
