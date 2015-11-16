@@ -18,7 +18,7 @@ Live update of list by filters (2) - Eric [DONE]
 
 Hide all database credentials in a config file (4) --> Christine [DONE] - committed 
 
-Format all course entries, make everything all caps, course ID has space in it (3)
+Format all course entries, make everything all caps, course ID has space in it (3) - Eric [DONE]
 
 Create 'clear' button for search form by linking back to index.php(2) - Christine
 
@@ -28,7 +28,7 @@ Filter the Course Name and Course Number with respect to each other (3)
 
 Automatically capitalize all inputs (4) - Eric [DONE]
 
-Displaying the names in the dropdowns still glitches when there are double spaces between words (3) - Eric 
+Displaying the names in the dropdowns still glitches when there are double spaces between words (3) - Eric  [FIXED]
 
 Weird bug where if you pick a course but then pick a school that doesn't have that course it will reset the course name dropdown but won't reset the display (4)
 
