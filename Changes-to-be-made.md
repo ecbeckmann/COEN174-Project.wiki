@@ -30,9 +30,9 @@ Automatically capitalize all inputs (4) - Eric [DONE]
 
 Displaying the names in the dropdowns still glitches when there are double spaces between words (3) - Eric  [FIXED]
 
-Weird bug where if you pick a course but then pick a school that doesn't have that course it will reset the course name dropdown but won't reset the display (4)
+Weird bug where if you pick a course but then pick a school that doesn't have that course it will reset the course name dropdown but won't reset the display (4) - Eric [FIXED]
 
-"Discrete" is misspelled on add course (4)
+"Discrete" is misspelled on add course (4) - Eric [FIXED]
 
 
 **Comments from Mikael:**
