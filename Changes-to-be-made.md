@@ -28,7 +28,7 @@ Filter the Course Name and Course Number with respect to each other (3)
 
 Automatically capitalize all inputs (4) - Eric [DONE]
 
-Displaying the names in the dropdowns still glitches when there are double spaces between words (3) - Eric [FIXED]
+Displaying the names in the dropdowns still glitches when there are double spaces between words (3) - Eric 
 
 Weird bug where if you pick a course but then pick a school that doesn't have that course it will reset the course name dropdown but won't reset the display (4)
 
