@@ -41,7 +41,7 @@ The login page should have a "Back Home" button to bring you back to the main pa
 
 The "Back Home" button on the add courses page should go back to the main page and not just the previous page. (3) - Christine [DONE]
 
-The SCU Equivalent Name on the add courses page shouldn't be modifiable (4) - Eric [DONE]
+The SCU Equivalent Name on the add courses page shouldn't be modifiable (4)
 
 When the dropdown filters are changed, we shouldn't reload the page do display all the courses again (4) - Eric [FIXED WITH LIVE UPDATING OF RESULTS]
 
