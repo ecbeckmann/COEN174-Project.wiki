@@ -32,6 +32,8 @@ Displaying the names in the dropdowns still glitches when there are double space
 
 Weird bug where if you pick a course but then pick a school that doesn't have that course it will reset the course name dropdown but won't reset the display (4)
 
+"Discrete" is misspelled on add course (4)
+
 
 **Comments from Mikael:**
 
