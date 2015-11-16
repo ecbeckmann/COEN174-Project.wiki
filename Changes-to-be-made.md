@@ -14,7 +14,7 @@ Export to CSV file (3)
 
 First choice in dropdown be “all” instead of blank for clarity (2) - Christine [DONE] -committed
 
-Live update of list by filters (2)
+Live update of list by filters (2) - Eric [DONE]
 
 Hide all database credentials in a config file (4) --> Christine [DONE] - committed 
 
@@ -39,7 +39,7 @@ The "Back Home" button on the add courses page should go back to the main page a
 
 The SCU Equivalent Name on the add courses page shouldn't be modifiable (4) - Eric [DONE]
 
-When the dropdown filters are changed, we shouldn't reload the page do display all the courses again (4)
+When the dropdown filters are changed, we shouldn't reload the page do display all the courses again (4) - Eric [FIXED WITH LIVE UPDATING OF RESULTS]
 
 We should change "Submit" to "Search" to make the function clearer (4)
 
