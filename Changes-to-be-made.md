@@ -43,4 +43,4 @@ When the dropdown filters are changed, we shouldn't reload the page do display a
 
 We should change "Submit" to "Search" to make the function clearer (4) - Eric [NO LONGER NEEDED BECAUSE WE REMOVED SEARCH BUTTON]
 
-We mispelled "Descriptions" on the main page (4)
+We mispelled "Descriptions" on the main page (4) - Eric [DONE]
