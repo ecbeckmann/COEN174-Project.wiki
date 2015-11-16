@@ -41,6 +41,6 @@ The SCU Equivalent Name on the add courses page shouldn't be modifiable (4) - Er
 
 When the dropdown filters are changed, we shouldn't reload the page do display all the courses again (4) - Eric [FIXED WITH LIVE UPDATING OF RESULTS]
 
-We should change "Submit" to "Search" to make the function clearer (4)
+We should change "Submit" to "Search" to make the function clearer (4) - Eric [NO LONGER NEEDED BECAUSE WE REMOVED SEARCH BUTTON]
 
 We mispelled "Descriptions" on the main page (4)
