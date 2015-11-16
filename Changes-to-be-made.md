@@ -20,7 +20,7 @@ Hide all database credentials in a config file (4) --> Christine [DONE] - commit
 
 Format all course entries, make everything all caps, course ID has space in it (3)
 
-Create 'clear' button for search form (2) - Christine [DONE/NEED TO PUSH] - committed
+Create 'clear' button for search form by linking back to index.php(2) - Christine
 
 Alphabetize the schools dropdown menu (4) - Eric [DONE]
 
