@@ -48,3 +48,10 @@ We mispelled "Descriptions" on the main page (4) - Eric [DONE]
 **Comments from Vishvesh**
 1) I checked the source code of the page and I found "<!DOCTYPE HTML>...</html>" twice in a single page. That isn't proper. (I'm not sure what page he is talking about because I couldn't find it)
 
+2) Never show your logic in frontend side.
+For example:
+function reload(form){...} and all
+
+As you are using PHP, I would suggest you to use AJAX. No need for user to see URL changing. And if you are using database, it can expose database structure too.
+
+3) Project concept is really good and much needed. And it is best if it can be implemented at University.
