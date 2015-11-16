@@ -28,7 +28,7 @@ Filter the Course Name and Course Number with respect to each other (3)
 
 Automatically capitalize all inputs (4) - Eric [DONE]
 
-Displaying the names in the dropdowns still glitches when there are double spaces between words (3)
+Displaying the names in the dropdowns still glitches when there are double spaces between words (3) - Eric [FIXED]
 
 
 **Comments from Mikael:**
