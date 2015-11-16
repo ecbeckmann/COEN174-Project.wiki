@@ -39,7 +39,7 @@ Weird bug where if you pick a course but then pick a school that doesn't have th
 
 The login page should have a "Back Home" button to bring you back to the main page (2) - Christine [DONE]
 
-The "Back Home" button on the add courses page should go back to the main page and not just the previous page. (3) - Christine [DONE]
+The "Back Home" button on the add courses page should go back to the main page and not just the previous page. (3) - Christine
 
 The SCU Equivalent Name on the add courses page shouldn't be modifiable (4)
 
